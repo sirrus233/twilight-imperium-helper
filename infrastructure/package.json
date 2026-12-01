@@ -8,7 +8,8 @@
         "build": "tsc",
         "watch": "tsc -w",
         "test": "jest",
-        "cdk": "cdk"
+        "cdk": "cdk",
+        "deploy": "npm run build && cdk deploy --profile twilightimperium --all"
     },
     "devDependencies": {
         "@eslint/js": "^9.9.0",
